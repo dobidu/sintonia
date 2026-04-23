@@ -1,0 +1,3 @@
+add_subdirectory(v01_sample)
+add_subdirectory(v10_effects)
+add_subdirectory(v20_templates)

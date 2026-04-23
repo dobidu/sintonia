@@ -1,0 +1,46 @@
+---
+Language: Cpp
+BasedOnStyle: LLVM
+IndentWidth: 4
+TabWidth: 4
+UseTab: Never
+ColumnLimit: 100
+
+# Nomes e alinhamento
+AlignConsecutiveDeclarations: false
+AlignConsecutiveAssignments: false
+AlignTrailingComments: true
+
+# Chaves
+BreakBeforeBraces: Attach
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortFunctionsOnASingleLine: Inline
+AllowShortLoopsOnASingleLine: false
+
+# Includes
+SortIncludes: CaseSensitive
+IncludeBlocks: Regroup
+IncludeCategories:
+  - Regex: '^"sintonia/'
+    Priority: 1
+  - Regex: '^<(catch2|nlohmann)/'
+    Priority: 2
+  - Regex: '^<'
+    Priority: 3
+
+# Ponteiros e referências — estilo C++ moderno
+PointerAlignment: Left      # int* p, não int *p
+ReferenceAlignment: Left    # const std::string& s
+
+# Espaços
+SpaceAfterCStyleCast: false
+SpaceBeforeParens: ControlStatements
+SpacesInAngles: Never
+SpacesInParentheses: false
+
+# Templates e lambdas
+AlwaysBreakTemplateDeclarations: Yes
+LambdaBodyIndentation: Signature
+
+# Comentários
+ReflowComments: false       # não reformata comentários em português

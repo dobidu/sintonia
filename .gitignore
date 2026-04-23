@@ -1,0 +1,35 @@
+# Build
+build/
+build-*/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+*.cmake
+Makefile
+
+# Binários e objetos
+*.o
+*.a
+*.so
+*.dylib
+*.out
+
+# IDE
+.vscode/
+.idea/
+*.user
+*.suo
+.vs/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+.__*
+
+# Temporários de teste
+/tmp/*.json
+*.json.tmp
+
+# Dependências baixadas pelo FetchContent (não versionar)
+_deps/
